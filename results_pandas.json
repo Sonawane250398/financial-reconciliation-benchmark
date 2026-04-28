@@ -1,0 +1,37 @@
+{
+  "benchmark": "pandas_baseline",
+  "runs": 5,
+  "times": [
+    3.956613208982162,
+    3.0651228749775328,
+    3.1672887500026263,
+    3.225317499949597,
+    2.8922817079583183
+  ],
+  "mean_time": 3.2613248083740474,
+  "std_time": 0.4087337994303815,
+  "total_detected": 10000,
+  "precision_recall": {
+    "mutated": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 5000,
+      "fp": 0,
+      "fn": 0
+    },
+    "orphaned": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 2500,
+      "fp": 0,
+      "fn": 0
+    },
+    "ghost": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 2500,
+      "fp": 0,
+      "fn": 0
+    }
+  }
+}

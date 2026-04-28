@@ -1,0 +1,37 @@
+{
+  "benchmark": "pushdown_duckdb",
+  "runs": 5,
+  "times": [
+    0.44202570896595716,
+    0.424550833995454,
+    0.42261749994941056,
+    0.42206687497673556,
+    0.42328370799077675
+  ],
+  "mean_time": 0.4269089251756668,
+  "std_time": 0.008501201774098228,
+  "total_detected": 10000,
+  "precision_recall": {
+    "mutated": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 5000,
+      "fp": 0,
+      "fn": 0
+    },
+    "orphaned": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 2500,
+      "fp": 0,
+      "fn": 0
+    },
+    "ghost": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 2500,
+      "fp": 0,
+      "fn": 0
+    }
+  }
+}
